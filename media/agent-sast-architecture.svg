@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="610" viewBox="0 0 540 610" role="img" aria-labelledby="title desc">
+  <title id="title">面向 AI 应用的 SAST 扫描器架构</title>
+  <desc id="desc">框架适配器从源码、工具注册和部署配置生成带来源的 Agent IR。路径与权限分析生成静态证据，语义评估给出复核顺序。两路结果汇入扫描报告，可另附隔离测试中的调用与授权记录。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#476861"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: #173c36; }
+      .label { font-size: 22px; font-weight: 650; }
+      .detail { font-size: 18px; }
+      .box { fill: #f4f8f5; stroke: #94ada3; stroke-width: 1.5; }
+      .flow { fill: none; stroke: #476861; stroke-width: 2; marker-end: url(#arrow); }
+      .light { fill: #fff; }
+    </style>
+  </defs>
+
+  <rect x="34" y="8" width="472" height="48" rx="7" class="box"/>
+  <text x="270" y="39" class="label">应用源码 · 工具注册 · 部署配置</text>
+  <path d="M270 56 V78" class="flow"/>
+
+  <rect x="34" y="81" width="472" height="68" rx="7" class="box"/>
+  <text x="270" y="109" class="label">框架适配器</text>
+  <text x="270" y="135" class="detail">解析工具分派、上下文组装和权限声明</text>
+  <path d="M270 149 V171" class="flow"/>
+
+  <rect x="34" y="174" width="472" height="72" rx="7" fill="#24594f"/>
+  <text x="270" y="203" class="label light">Agent IR · 带来源的中间表示</text>
+  <text x="270" y="230" class="detail light">记录数据流、可选动作、授权条件与源码位置</text>
+  <path d="M270 246 V262 H137 V278" class="flow"/>
+  <path d="M270 262 H403 V278" class="flow"/>
+
+  <rect x="8" y="281" width="258" height="77" rx="7" class="box"/>
+  <text x="137" y="312" class="label">路径与权限分析</text>
+  <text x="137" y="340" class="detail">发送路径上有无确认检查</text>
+  <rect x="274" y="281" width="258" height="77" rx="7" class="box"/>
+  <text x="403" y="312" class="label">语义评估</text>
+  <text x="403" y="340" class="detail">结合任务意图给出复核顺序</text>
+  <path d="M137 358 V380 H270" fill="none" stroke="#476861" stroke-width="2"/>
+  <path d="M403 358 V380 H270 V401" class="flow"/>
+
+  <rect x="34" y="404" width="472" height="73" rx="7" fill="#e1eee7" stroke="#477968" stroke-width="2"/>
+  <text x="270" y="434" class="label">扫描报告</text>
+  <text x="270" y="461" class="detail">候选路径、授权依据、复核理由与证据缺口</text>
+
+  <path d="M270 525 V480" class="flow" stroke-dasharray="5 4"/>
+  <text x="345" y="507" class="detail">按需附入报告</text>
+  <rect x="34" y="525" width="472" height="72" rx="7" fill="#fff" stroke="#728c82" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="270" y="554" class="label">隔离测试的运行记录</text>
+  <text x="270" y="582" class="detail">选了哪个工具、服务是否放行、邮件是否投递</text>
+</svg>

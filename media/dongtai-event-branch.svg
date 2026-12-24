@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="434" viewBox="0 0 550 434" role="img" aria-labelledby="title desc">
+  <title id="title">事件 22 产生的字符串流向了两个方法</title>
+  <desc id="desc">事件 23 的 getChars 和事件 24 的 append 都读取事件 22 的字符串 fragment。23 写入字符数组 chars，另一条路径经过 24 和 25，最终将字符串 command 传给事件 26 的 exec。</desc>
+  <defs>
+    <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#08735f"/>
+    </marker>
+    <marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#647779"/>
+    </marker>
+    <style>
+      text { font: 20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #193c37; text-anchor: middle; }
+      .code { font-family: "SFMono-Regular", Menlo, Consolas, monospace; }
+      .accent { fill: #086654; font-weight: 600; }
+      .muted { fill: #485e5d; }
+      .code { font-size: 22px; }
+      .step { fill: #e1f1ea; stroke: #478b79; stroke-width: 1.7; }
+      .edge { stroke: #08735f; stroke-width: 3; marker-end: url(#green); }
+      .branch { fill: none; stroke: #647779; stroke-width: 2.5; stroke-dasharray: 7 5; marker-end: url(#gray); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="548" height="432" rx="14" fill="#f7faf9" stroke="#d2e0dc"/>
+  <rect class="step" x="25" y="22" width="240" height="54" rx="8"/>
+  <text class="code" x="145" y="57">22  toString</text>
+  <path class="edge" d="M145 76V130"/>
+  <path class="edge" d="M145 188V242"/>
+  <path class="edge" d="M145 300V354"/>
+  <text x="78" y="111" class="code accent">fragment</text>
+  <text x="78" y="223" class="code accent">cmdBuf</text>
+  <text x="78" y="335" class="code accent">command</text>
+  <rect class="step" x="25" y="134" width="240" height="54" rx="8"/>
+  <text class="code" x="145" y="169">24  append</text>
+  <rect class="step" x="25" y="246" width="240" height="54" rx="8"/>
+  <text class="code" x="145" y="281">25  toString</text>
+  <rect x="25" y="358" width="240" height="54" rx="8" fill="#155b4e"/>
+  <text class="code" x="145" y="393" style="fill:white">26  exec(P1)</text>
+
+  <path class="branch" d="M265 49H391Q413 49 413 71V130"/>
+  <text class="code muted" x="475" y="111">fragment</text>
+  <rect x="300" y="134" width="226" height="54" rx="8" fill="#fff" stroke="#829894" stroke-width="1.7"/>
+  <text class="code muted" x="413" y="169">23  getChars</text>
+  <path class="branch" d="M413 188V241"/>
+  <text x="413" y="275" class="muted">写入字符数组 chars</text>
+  <path d="M319 312H507" stroke="#ccdbd7" stroke-width="1.5"/>
+  <path d="M335 346H387" class="edge"/>
+  <text x="448" y="353" class="accent">回放路径</text>
+  <path d="M335 386H387" class="branch"/>
+  <text x="448" y="393" class="muted">其他分支</text>
+</svg>

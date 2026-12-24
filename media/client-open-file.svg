@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="422" viewBox="0 0 640 422" role="img" aria-labelledby="title desc">
+  <title id="title">同一路径和两个文件对象</title>
+  <desc id="desc">第一次打开 draft.txt 后，描述符指向写有 Alice 的文件。删除后重建同名文件，路径改为指向 Bob，旧描述符仍指向原文件。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#185b9a"/></marker>
+    <marker id="tip-g" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#09665a"/></marker>
+    <marker id="tip-s" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#49657d"/></marker>
+  </defs>
+  <rect width="640" height="422" rx="14" fill="#f7f9fc"/>
+  <text x="24" y="37" text-anchor="start" font-size="23" fill="#193247" font-weight="600">打开 draft.txt 后</text>
+  <rect x="20" y="61" width="190" height="54" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text x="115.0" y="95.14" text-anchor="middle" font-size="21" fill="#193247">路径 draft.txt</text>
+  <rect x="20" y="135" width="190" height="54" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="115.0" y="169.14" text-anchor="middle" font-size="21" fill="#185b9a">已打开的 fd</text>
+  <rect x="348" y="80" width="262" height="92" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="479.0" y="119.0" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">原文件</text>
+  <text x="479.0" y="146.0" text-anchor="middle" font-size="22" fill="#185b9a">内容 Alice</text>
+  <path d="M210 88H280V102H345" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <path d="M210 162H280V148H345" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <path d="M22 215H618" stroke="#cfdae4" stroke-width="1.5"/>
+  <text x="24" y="254" text-anchor="start" font-size="23" fill="#193247" font-weight="600">删除后重建同名文件</text>
+  <rect x="20" y="277" width="190" height="51" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text x="115.0" y="309.64" text-anchor="middle" font-size="21" fill="#193247">路径 draft.txt</text>
+  <rect x="20" y="350" width="190" height="51" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="115.0" y="382.64" text-anchor="middle" font-size="21" fill="#185b9a">已打开的 fd</text>
+  <rect x="348" y="277" width="262" height="51" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text x="479.0" y="309.64" text-anchor="middle" font-size="21" fill="#09665a">新文件  ·  内容 Bob</text>
+  <rect x="348" y="350" width="262" height="51" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="479.0" y="382.64" text-anchor="middle" font-size="21" fill="#185b9a">原文件  ·  内容 Alice</text>
+  <path d="M210 303H345" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <path d="M210 376H345" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img" aria-labelledby="title desc">
+  <title id="title">保存订单 order-7 的凭证</title>
+  <desc id="desc">订单页把请求发给宿主，收到接收回执。宿主检查页面身份并请用户确认，然后向订单服务请求 order-7 的凭证。订单服务校验读取权并返回文件。宿主等用户选定位置并写入成功后，才把已保存的消息发回网页。</desc>
+  <defs>
+    <style>
+      text { font: 22px Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif; text-anchor: middle; fill: #21384e }
+      .role { font-weight: 650; font-size: 23px }
+      .request { stroke: #1763a0; stroke-width: 2.5; fill: none; marker-end: url(#blue) }
+      .reply { stroke: #14715e; stroke-width: 2.5; stroke-dasharray: 7 4; fill: none; marker-end: url(#green) }
+      .result { fill: #066b58 }
+      .step { fill: #fff; stroke: #b7cada; stroke-width: 1.5 }
+    </style>
+    <marker id="blue" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#1763a0"/></marker>
+    <marker id="green" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#14715e"/></marker>
+  </defs>
+  <rect width="640" height="500" rx="14" fill="#f6f9fc"/>
+  <path d="M80 70V480 M320 70V480 M560 70V480" stroke="#b4c7db" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="16" y="18" width="128" height="50" rx="8" fill="#deedff"/>
+  <rect x="232" y="18" width="176" height="50" rx="8" fill="#deedff"/>
+  <rect x="494" y="18" width="132" height="50" rx="8" fill="#ddf3ed"/>
+  <text class="role" x="80" y="51">订单页</text>
+  <text class="role" x="320" y="51">客户端宿主</text>
+  <text class="role" x="560" y="51">订单服务</text>
+  <text x="200" y="100">请求保存 order-7</text>
+  <path class="request" d="M80 111H318"/>
+  <rect class="step" x="191" y="125" width="258" height="43" rx="7"/>
+  <text x="320" y="154">核对页面来源与参数</text>
+  <text class="result" x="200" y="196">已收到请求</text>
+  <path class="reply" d="M320 207H82"/>
+  <rect class="step" x="174" y="222" width="292" height="43" rx="7"/>
+  <text x="320" y="251">请用户确认账号与订单</text>
+  <text x="440" y="295">取 order-7 凭证</text>
+  <path class="request" d="M320 306H558"/>
+  <text class="result" x="440" y="342">鉴权通过，返回文件</text>
+  <path class="reply" d="M560 353H322"/>
+  <rect class="step" x="174" y="371" width="292" height="43" rx="7"/>
+  <text x="320" y="400">用户选择位置，写入成功</text>
+  <text class="result" x="200" y="447">已保存</text>
+  <path class="reply" d="M320 458H82"/>
+</svg>

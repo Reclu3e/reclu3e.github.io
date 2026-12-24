@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="512" viewBox="0 0 536 512" role="img" aria-labelledby="title desc">
+  <title id="title">OpenRASP 的 Java 探针和管理后台</title>
+  <desc id="desc">应用进程内，业务方法将参数交给探针，探针调用 V8 中的 JavaScript 插件并执行检查决定。启用远程管理时，探针向 Agent Server 发送心跳和告警，通过心跳响应获取配置与插件。Panel Server 管理策略，MongoDB 保存应用配置和插件，Elasticsearch 用于检索告警。</desc>
+  <defs>
+    <marker id="local" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#176553"/>
+    </marker>
+    <marker id="remote" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#4a637a"/>
+    </marker>
+    <style>
+      text { font: 20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: #193c37; }
+      .heading { font-size: 22px; font-weight: 650; }
+      .name { font: 600 21px -apple-system, BlinkMacSystemFont, sans-serif; }
+      .muted { fill: #40596d; font-size: 19px; }
+      .box { fill: #fff; stroke: #a1b6c5; stroke-width: 1.5; }
+      .call { fill: none; stroke: #176553; stroke-width: 2.5; marker-end: url(#local); }
+      .sync { fill: none; stroke: #4a637a; stroke-width: 2; marker-end: url(#remote); }
+    </style>
+  </defs>
+  <rect width="536" height="512" fill="#fff"/>
+  <rect x="2" y="2" width="532" height="182" rx="14" fill="#e9f5ef" stroke="#91b7a8"/>
+  <text x="268" y="36" class="heading">应用 JVM</text>
+  <rect x="20" y="54" width="167" height="109" rx="9" fill="#fff" stroke="#91b7a8" stroke-width="1.5"/>
+  <text x="103" y="101" class="heading">业务方法</text>
+  <text x="103" y="132">插桩后的调用</text>
+  <rect x="295" y="54" width="221" height="109" rx="9" fill="#155b4e"/>
+  <text x="405" y="87" class="heading" style="fill:white">Java Agent</text>
+  <text x="405" y="119" style="fill:white">Hook 与检查器</text>
+  <text x="405" y="145" style="fill:white">V8 执行 JS 插件</text>
+  <path class="call" d="M187 92H291"/>
+  <text x="241" y="81">参数</text>
+  <path class="call" d="M295 124H191"/>
+  <text x="241" y="151">检查结果</text>
+  <rect x="2" y="256" width="532" height="254" rx="14" fill="#eff4f8" stroke="#acbfce"/>
+  <text x="132" y="291" class="heading" style="fill:#294b65">管理后台（可选）</text>
+  <path class="sync" d="M316 163V307" stroke-dasharray="6 4"/>
+  <text x="244" y="227" class="muted">心跳、告警</text>
+  <path class="sync" d="M493 311V167" stroke-dasharray="6 4"/>
+  <text x="405" y="227" class="muted">配置、插件</text>
+  <rect class="box" x="20" y="311" width="218" height="74" rx="9"/>
+  <text x="129" y="341" class="name">Panel Server</text>
+  <text x="129" y="369" class="muted">管理应用和策略</text>
+  <rect class="box" x="295" y="311" width="221" height="74" rx="9"/>
+  <text x="405" y="341" class="name">Agent Server</text>
+  <text x="405" y="369" class="muted">与探针通信</text>
+  <path class="sync" d="M109 385V423"/>
+  <path class="sync" d="M207 427V406H329V389"/>
+  <path class="sync" d="M416 385V423"/>
+  <rect class="box" x="20" y="427" width="218" height="68" rx="9"/>
+  <text x="129" y="455" class="name">MongoDB</text>
+  <text x="129" y="482" class="muted">应用配置和插件</text>
+  <rect class="box" x="295" y="427" width="221" height="68" rx="9"/>
+  <text x="405" y="455" class="name">Elasticsearch</text>
+  <text x="405" y="482" class="muted">告警检索</text>
+</svg>

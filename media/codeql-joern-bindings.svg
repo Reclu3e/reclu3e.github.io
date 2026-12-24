@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="596" viewBox="0 0 800 596" role="img" aria-labelledby="title desc">
+  <title id="title">同一份 Java 代码的关系记录与属性图</title>
+  <desc id="desc">调用 call4、call6、call12 分别有实参 read4、read6、read12。前两个实参引用变量 decl3，最后一个实参引用 decl10。两个变量都叫 message。上图按实体连接三组关系，下图沿 ARGUMENT 和 REF 边访问相同的实体。</desc>
+  <defs>
+    <style>
+      text { font-family: Menlo, Consolas, monospace; font-size: 17px; fill: #233750; text-anchor: middle; }
+      .title { font-family: Inter, Arial, sans-serif; font-size: 23px; font-weight: 650; text-anchor: start; }
+      .key { font-weight: 650; fill: #1459a0; }
+      .var { font-weight: 650; fill: #076658; }
+      .heading { font-size: 17px; fill: #43566c; }
+      .edge { font-size: 16px; fill: #43566c; }
+      .label { font-size: 18px; font-weight: 600; }
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#66849a"/>
+    </marker>
+  </defs>
+  <rect width="800" height="596" rx="14" fill="#f8fafc"/>
+  <text x="24" y="37" class="title">CodeQL</text>
+  <text x="143.0" y="70" class="label">exprs</text>
+  <rect x="24" y="83" width="238" height="157" rx="8" fill="#fff" stroke="#c8d4e1" stroke-width="1.5"/>
+  <text x="78" y="109" class="heading">parent</text>
+  <text x="150" y="109" class="heading">idx</text>
+  <text x="219" y="109" class="heading">id</text>
+  <path d="M25 123H261" stroke="#d6e0ea"/>
+  <text x="78" y="149" class="">call4</text>
+  <text x="150" y="149" class="">0</text>
+  <text x="219" y="149" class="key">read4</text>
+  <path d="M25 162H261" stroke="#d6e0ea"/>
+  <text x="78" y="188" class="">call6</text>
+  <text x="150" y="188" class="">0</text>
+  <text x="219" y="188" class="key">read6</text>
+  <path d="M25 201H261" stroke="#d6e0ea"/>
+  <text x="78" y="227" class="">call12</text>
+  <text x="150" y="227" class="">0</text>
+  <text x="219" y="227" class="key">read12</text>
+  <text x="396.5" y="70" class="label">variableBinding</text>
+  <rect x="288" y="83" width="217" height="157" rx="8" fill="#fff" stroke="#c8d4e1" stroke-width="1.5"/>
+  <text x="340" y="109" class="heading">expr</text>
+  <text x="438" y="109" class="heading">variable</text>
+  <path d="M289 123H504" stroke="#d6e0ea"/>
+  <text x="340" y="149" class="key">read4</text>
+  <text x="438" y="149" class="var">decl3</text>
+  <path d="M289 162H504" stroke="#d6e0ea"/>
+  <text x="340" y="188" class="key">read6</text>
+  <text x="438" y="188" class="var">decl3</text>
+  <path d="M289 201H504" stroke="#d6e0ea"/>
+  <text x="340" y="227" class="key">read12</text>
+  <text x="438" y="227" class="var">decl10</text>
+  <text x="653.5" y="70" class="label">localvars</text>
+  <rect x="531" y="83" width="245" height="118" rx="8" fill="#fff" stroke="#c8d4e1" stroke-width="1.5"/>
+  <text x="580" y="109" class="heading">id</text>
+  <text x="692" y="109" class="heading">nodeName</text>
+  <path d="M532 123H775" stroke="#d6e0ea"/>
+  <text x="580" y="149" class="var">decl3</text>
+  <text x="692" y="149" class="">message</text>
+  <path d="M532 162H775" stroke="#d6e0ea"/>
+  <text x="580" y="188" class="var">decl10</text>
+  <text x="692" y="188" class="">message</text>
+  <path d="M24 264H776" stroke="#d6e0ea"/>
+  <text x="24" y="302" class="title">Joern</text>
+  <text x="106" y="337" class="label">CALL</text>
+  <text x="394" y="337" class="label">IDENTIFIER</text>
+  <text x="677" y="337" class="label">LOCAL</text>
+  <rect x="24" y="356" width="164" height="52" rx="8" fill="#fff" stroke="#c8d4e1" stroke-width="1.5"/>
+  <text x="106" y="388" class="">call4  println</text>
+  <rect x="306" y="356" width="176" height="52" rx="8" fill="#e9f3ff" stroke="#a8c9eb" stroke-width="1.5"/>
+  <text x="394" y="388" class="key">read4  message</text>
+  <path d="M189 382 L303 382" stroke="#66849a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="247" y="372" class="edge">ARGUMENT</text>
+  <rect x="24" y="435" width="164" height="52" rx="8" fill="#fff" stroke="#c8d4e1" stroke-width="1.5"/>
+  <text x="106" y="467" class="">call6  println</text>
+  <rect x="306" y="435" width="176" height="52" rx="8" fill="#e9f3ff" stroke="#a8c9eb" stroke-width="1.5"/>
+  <text x="394" y="467" class="key">read6  message</text>
+  <path d="M189 461 L303 461" stroke="#66849a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="247" y="451" class="edge">ARGUMENT</text>
+  <rect x="24" y="514" width="164" height="52" rx="8" fill="#fff" stroke="#c8d4e1" stroke-width="1.5"/>
+  <text x="106" y="546" class="">call12  println</text>
+  <rect x="306" y="514" width="176" height="52" rx="8" fill="#e9f3ff" stroke="#a8c9eb" stroke-width="1.5"/>
+  <text x="394" y="546" class="key">read12  message</text>
+  <path d="M189 540 L303 540" stroke="#66849a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="247" y="530" class="edge">ARGUMENT</text>
+  <rect x="578" y="395.5" width="198" height="52" rx="8" fill="#e0f5ef" stroke="#93d0bc" stroke-width="1.5"/>
+  <text x="677" y="427.5" class="var">decl3  message</text>
+  <rect x="578" y="514" width="198" height="52" rx="8" fill="#e0f5ef" stroke="#93d0bc" stroke-width="1.5"/>
+  <text x="677" y="546" class="var">decl10  message</text>
+  <path d="M483 382 L575 410" stroke="#66849a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="530" y="384" class="edge">REF</text>
+  <path d="M483 461 L575 433" stroke="#66849a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="530" y="471" class="edge">REF</text>
+  <path d="M483 540 L575 540" stroke="#66849a" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="530" y="530" class="edge">REF</text>
+</svg>

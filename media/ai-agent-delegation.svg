@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">父任务与子任务的委托范围</title>
+  <desc id="desc">Alice 的权限包括查商城、查仓储、写发布单-7。主任务只接收查商城 和写发布单-7，查询子任务只接收查商城。执行时各层仍需有效。</desc>
+  <style>
+    text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+  </style>
+  <rect width="640" height="440" rx="14" fill="#f7f9fc"/>
+  <text x="24" y="38" text-anchor="start" font-size="24" font-weight="600" fill="#193247">按任务收窄可用权限</text>
+  <text x="278" y="88" text-anchor="middle" font-size="22" font-weight="600" fill="#193247">查商城</text>
+  <text x="412" y="88" text-anchor="middle" font-size="22" font-weight="600" fill="#193247">查仓储</text>
+  <text x="546" y="88" text-anchor="middle" font-size="22" font-weight="600" fill="#193247">写发布单-7</text>
+  <rect x="24" y="108" width="176" height="88" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.5"/>
+  <text x="112" y="143" text-anchor="middle" font-size="22" font-weight="600" fill="#185b9a">用户</text>
+  <text x="112" y="176" text-anchor="middle" font-size="21" font-weight="500" fill="#185b9a">Alice</text>
+  <rect x="217" y="108" width="122" height="88" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.5"/>
+  <text x="278" y="159.0" text-anchor="middle" font-size="23" font-weight="600" fill="#185b9a">允许</text>
+  <rect x="351" y="108" width="122" height="88" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.5"/>
+  <text x="412" y="159.0" text-anchor="middle" font-size="23" font-weight="600" fill="#185b9a">允许</text>
+  <rect x="485" y="108" width="122" height="88" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.5"/>
+  <text x="546" y="159.0" text-anchor="middle" font-size="23" font-weight="600" fill="#185b9a">允许</text>
+  <rect x="24" y="216" width="176" height="88" rx="10" fill="#f0eafa" stroke="#b9a2dd" stroke-width="1.5"/>
+  <text x="112" y="251" text-anchor="middle" font-size="22" font-weight="600" fill="#67479a">发布主任务</text>
+  <text x="112" y="284" text-anchor="middle" font-size="21" font-weight="500" fill="#67479a">planner</text>
+  <rect x="217" y="216" width="122" height="88" rx="10" fill="#f0eafa" stroke="#b9a2dd" stroke-width="1.5"/>
+  <text x="278" y="267.0" text-anchor="middle" font-size="23" font-weight="600" fill="#67479a">允许</text>
+  <rect x="351" y="216" width="122" height="88" rx="10" fill="#edf2f6" stroke="#c4d1dc" stroke-width="1.5"/>
+  <text x="412" y="267.0" text-anchor="middle" font-size="23" font-weight="600" fill="#485e72">—</text>
+  <rect x="485" y="216" width="122" height="88" rx="10" fill="#f0eafa" stroke="#b9a2dd" stroke-width="1.5"/>
+  <text x="546" y="267.0" text-anchor="middle" font-size="23" font-weight="600" fill="#67479a">允许</text>
+  <rect x="24" y="324" width="176" height="88" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.5"/>
+  <text x="112" y="359" text-anchor="middle" font-size="22" font-weight="600" fill="#09665a">版本查询子任务</text>
+  <text x="112" y="392" text-anchor="middle" font-size="21" font-weight="500" fill="#09665a">reader</text>
+  <rect x="217" y="324" width="122" height="88" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.5"/>
+  <text x="278" y="375.0" text-anchor="middle" font-size="23" font-weight="600" fill="#09665a">允许</text>
+  <rect x="351" y="324" width="122" height="88" rx="10" fill="#edf2f6" stroke="#c4d1dc" stroke-width="1.5"/>
+  <text x="412" y="375.0" text-anchor="middle" font-size="23" font-weight="600" fill="#485e72">—</text>
+  <rect x="485" y="324" width="122" height="88" rx="10" fill="#edf2f6" stroke="#c4d1dc" stroke-width="1.5"/>
+  <text x="546" y="375.0" text-anchor="middle" font-size="23" font-weight="600" fill="#485e72">—</text>
+</svg>

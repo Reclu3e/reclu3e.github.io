@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="316" viewBox="0 0 550 316" role="img" aria-labelledby="title desc">
+  <title id="title">固定前缀怎样改变污点范围</title>
+  <desc id="desc">从请求取出的 abc 带有标记，范围为 [0, 3)。在前面加上固定字符串 id=，同样三个字符在新字符串中的范围变成 [3, 6)。</desc>
+  <defs>
+    <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#08735f"/>
+    </marker>
+    <style>
+      text { font: 20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #193c37; text-anchor: middle; }
+      .heading { font-size: 23px; font-weight: 650; }
+      .code { font-family: "SFMono-Regular", Menlo, Consolas, monospace; }
+      .accent { fill: #086654; font-weight: 600; }
+      .muted { fill: #485e5d; }
+      .taint { fill: #116c59; }
+      .split { stroke: #87c2b1; stroke-width: 1.5; }
+      .letters text { fill: white; font: 600 29px Menlo, Consolas, monospace; }
+      .letters .fixed { fill: #334e49; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="548" height="314" rx="14" fill="#f7faf9" stroke="#d2e0dc"/>
+  <text x="35" y="39" style="text-anchor:start" class="heading">读取参数 id</text>
+  <text x="509" y="39" style="text-anchor:end" class="code accent">[0, 3)</text>
+  <path d="M59 111H275L491 207H275Z" fill="#d6eee4"/>
+  <rect x="59" y="57" width="216" height="54" rx="6" class="taint"/>
+  <path class="split" d="M131 57V111 M203 57V111"/>
+  <g class="letters">
+    <text x="95" y="93">a</text>
+    <text x="167" y="93">b</text>
+    <text x="239" y="93">c</text>
+  </g>
+  <path d="M183 125L367 193" stroke="#08735f" stroke-width="2.5" marker-end="url(#green)"/>
+  <text x="410" y="143" class="accent">偏移 3 个字符</text>
+  <text x="151" y="188" class="muted">固定前缀</text>
+  <rect x="59" y="207" width="216" height="54" rx="6" fill="#e3e9e8" stroke="#9eb0ae"/>
+  <path d="M131 207V261 M203 207V261" stroke="#9eb0ae" stroke-width="1.5"/>
+  <rect x="275" y="207" width="216" height="54" rx="6" class="taint"/>
+  <path class="split" d="M347 207V261 M419 207V261"/>
+  <g class="letters">
+    <text class="fixed" x="95" y="243">i</text>
+    <text class="fixed" x="167" y="243">d</text>
+    <text class="fixed" x="239" y="243">=</text>
+    <text x="311" y="243">a</text>
+    <text x="383" y="243">b</text>
+    <text x="455" y="243">c</text>
+  </g>
+  <text x="35" y="296" class="heading" style="text-anchor:start">拼接后</text>
+  <text x="509" y="296" style="text-anchor:end" class="code accent">[3, 6)</text>
+</svg>

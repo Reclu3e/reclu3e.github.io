@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="513" viewBox="0 0 640 513" role="img" aria-labelledby="title desc">
+  <title id="title">同一个 pass 摘要在两个调用点的应用</title>
+  <desc id="desc">原程序的 read() 只到达 a。将第 7 行改成 pass(a) 后，第 6 行的返回值先赋给 a，再作为第 7 行的实参传入，因而也能到达 b。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#185b9a"/></marker>
+    <marker id="tip-g" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#09665a"/></marker>
+    <marker id="tip-s" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#49657d"/></marker>
+  </defs>
+  <rect width="640" height="513" rx="14" fill="#f7f9fc"/>
+  <text x="24" y="39" text-anchor="start" font-size="23" fill="#193247" font-weight="600">两次调用分别传入自己的实参</text>
+  <rect x="17" y="64" width="130" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="82.0" y="99.14" text-anchor="middle" font-size="21" fill="#185b9a">read()</text>
+  <path d="M148 92H188" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <rect x="191" y="64" width="182" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="282.0" y="99.14" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">第 6 行  pass</text>
+  <path d="M374 92H413" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <rect x="416" y="64" width="52" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="442.0" y="99.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">a</text>
+  <path d="M469 92H503" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text class="code" x="568" y="99" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">show(a)</text>
+  <rect x="17" y="148" width="130" height="56" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="82.0" y="183.14" text-anchor="middle" font-size="21" fill="#193247">"World!"</text>
+  <path d="M148 176H188" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <rect x="191" y="148" width="182" height="56" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text x="282.0" y="183.14" text-anchor="middle" font-size="21" fill="#193247" font-weight="600">第 7 行  pass</text>
+  <path d="M374 176H413" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <rect x="416" y="148" width="52" height="56" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="442.0" y="183.82" text-anchor="middle" font-size="23" fill="#193247" font-weight="600">b</text>
+  <path d="M469 176H503" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <text class="code" x="568" y="183" text-anchor="middle" font-size="21" fill="#49657d" font-weight="600">show(b)</text>
+  <path d="M22 232H618" stroke="#cfdae4" stroke-width="1.5"/>
+  <text x="24" y="272" text-anchor="start" font-size="23" fill="#193247" font-weight="600">第 7 行改为 b = pass(a)</text>
+  <rect x="17" y="297" width="130" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="82.0" y="332.14" text-anchor="middle" font-size="21" fill="#185b9a">read()</text>
+  <path d="M148 325H188" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <rect x="191" y="297" width="182" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="282.0" y="332.14" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">第 6 行  pass</text>
+  <path d="M374 325H413" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <rect x="416" y="297" width="52" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="442.0" y="332.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">a</text>
+  <path d="M469 325H503" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text class="code" x="568" y="332" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">show(a)</text>
+  <rect x="17" y="429" width="130" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="82.0" y="464.14" text-anchor="middle" font-size="21" fill="#185b9a">a</text>
+  <path d="M148 457H188" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <rect x="191" y="429" width="182" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text x="282.0" y="464.14" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">第 7 行  pass</text>
+  <path d="M374 457H413" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <rect x="416" y="429" width="52" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="442.0" y="464.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">b</text>
+  <path d="M469 457H503" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text class="code" x="568" y="464" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">show(b)</text>
+  <path d="M442 354V392H82V426" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <rect x="150" y="370" width="230" height="43" rx="10" fill="#f7f9fc" stroke="none" stroke-width="1.6"/>
+  <text x="265" y="400" text-anchor="middle" font-size="21" fill="#09665a" font-weight="600">第 7 行读取 a</text>
+</svg>

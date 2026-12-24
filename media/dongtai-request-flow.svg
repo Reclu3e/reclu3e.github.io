@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="322" viewBox="0 0 550 322" role="img" aria-labelledby="title desc">
+  <title id="title">一次商品查询中的请求与方法事件</title>
+  <desc id="desc">功能测试向应用发出查询请求并接收响应。同一 JVM 内的 Java Agent 通过插桩回调收集方法事件，请求结束后将方法池上报给 DongTai 服务端。</desc>
+  <defs>
+    <marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#647779"/>
+    </marker>
+    <marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#08735f"/>
+    </marker>
+    <style>
+      text { font: 20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #193c37; text-anchor: middle; }
+      .heading { font-size: 23px; font-weight: 650; }
+      .accent { fill: #086654; font-weight: 600; }
+      .muted { fill: #485e5d; }
+      .node { fill: #fff; stroke: #95b3aa; stroke-width: 1.5; }
+      .http { fill: none; stroke: #647779; stroke-width: 2.3; marker-end: url(#gray); }
+      .event { fill: none; stroke: #08735f; stroke-width: 3; marker-end: url(#green); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="548" height="320" rx="14" fill="#f7faf9" stroke="#d2e0dc"/>
+  <rect x="289" y="17" width="243" height="288" rx="13" fill="#ebf4f0" stroke="#6a9587" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text class="accent" x="410" y="47">应用 JVM</text>
+  <rect class="node" x="308" y="62" width="205" height="82" rx="9"/>
+  <text class="heading" x="410" y="96">业务代码</text>
+  <text class="muted" x="410" y="125">读取商品编号</text>
+  <rect class="node" x="18" y="62" width="165" height="82" rx="9"/>
+  <text class="heading" x="100" y="96">功能测试</text>
+  <text class="muted" x="100" y="125">查询商品</text>
+  <text class="muted" x="245" y="75">请求</text>
+  <path class="http" d="M183 85H305"/>
+  <path class="http" d="M308 120H186"/>
+  <text class="muted" x="245" y="144">响应</text>
+
+  <path class="event" d="M410 144V202"/>
+  <text class="accent" x="354" y="181">插桩回调</text>
+  <rect class="node" x="308" y="206" width="205" height="82" rx="9"/>
+  <text class="heading" x="410" y="240">Java Agent</text>
+  <text class="muted" x="410" y="269">记录方法事件</text>
+  <path class="event" d="M308 247H186"/>
+  <text class="accent" x="245" y="235">方法池</text>
+  <rect x="18" y="206" width="165" height="82" rx="9" fill="#155b4e"/>
+  <text class="heading" x="100" y="240" style="fill:white">洞态服务端</text>
+  <text x="100" y="269" style="fill:white">还原传播路径</text>
+</svg>

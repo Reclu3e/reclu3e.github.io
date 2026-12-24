@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="448" viewBox="0 0 640 448" role="img" aria-labelledby="title desc">
+  <title id="title">show(*[], message) 的三种计数</title>
+  <desc id="desc">语法树里有 Starred 和 message 两个位置参数节点。运行时空列表展开成零项，只传入 message。旧接口排除解包项及其后的参数，得到零项。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#185b9a"/></marker>
+    <marker id="tip-g" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#09665a"/></marker>
+  </defs>
+  <rect width="640" height="448" rx="14" fill="#f7f9fc"/>
+  <rect x="100" y="20" width="440" height="55" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="320.0" y="55.66" text-anchor="middle" font-size="24" fill="#185b9a" font-weight="600">show(*[], message)</text>
+  <path d="M320 76V98H207V132" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <path d="M320 98H437V132" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text x="20" y="169" text-anchor="start" font-size="22" fill="#193247" font-weight="600">语法树</text>
+  <rect x="103" y="135" width="207" height="54" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="206.5" y="169.14" text-anchor="middle" font-size="21" fill="#193247">Starred([])</text>
+  <rect x="332" y="135" width="210" height="54" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="437.0" y="169.48" text-anchor="middle" font-size="22" fill="#193247">message</text>
+  <text x="594" y="170" text-anchor="middle" font-size="22" fill="#193247" font-weight="600">2 项</text>
+  <path d="M207 190V236" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <path d="M437 190V236" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <text x="20" y="273" text-anchor="start" font-size="22" fill="#193247" font-weight="600">运行时</text>
+  <rect x="103" y="239" width="207" height="54" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text x="206.5" y="273.14" text-anchor="middle" font-size="21" fill="#465e71">展开为空</text>
+  <rect x="332" y="239" width="210" height="54" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="437.0" y="273.48" text-anchor="middle" font-size="22" fill="#09665a">message</text>
+  <text x="594" y="274" text-anchor="middle" font-size="22" fill="#09665a" font-weight="600">1 项</text>
+  <path d="M22 319H618" stroke="#cfdae4" stroke-width="1.5"/>
+  <text x="320" y="352" text-anchor="middle" font-size="21" fill="#465e71">旧接口 getAnArg() 从语法树筛选</text>
+  <text x="20" y="404" text-anchor="start" font-size="22" fill="#193247" font-weight="600">旧接口</text>
+  <rect x="103" y="369" width="207" height="54" rx="10" fill="#ffeedb" stroke="#eeb47c" stroke-width="1.6"/>
+  <text x="206.5" y="403.14" text-anchor="middle" font-size="21" fill="#9a4619">跳过解包项</text>
+  <rect x="332" y="369" width="210" height="54" rx="10" fill="#ffeedb" stroke="#eeb47c" stroke-width="1.6"/>
+  <text x="437.0" y="403.14" text-anchor="middle" font-size="21" fill="#9a4619">前面有解包项</text>
+  <text x="594" y="404" text-anchor="middle" font-size="22" fill="#9a4619" font-weight="600">0 项</text>
+</svg>

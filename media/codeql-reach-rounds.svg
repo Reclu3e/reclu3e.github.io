@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="509" viewBox="0 0 640 509" role="img" aria-labelledby="title desc">
+  <title id="title">可达点对第一次出现的轮次</title>
+  <desc id="desc">从 init 到 read，read 与 test 互相可达，test 到 use。矩阵按起点和终点列出首次可达轮次。read 和 test 在第二轮能回到自身，init 和 use 不能。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#185b9a"/></marker>
+    <marker id="tip-s" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#49657d"/></marker>
+  </defs>
+  <rect width="640" height="509" rx="14" fill="#f7f9fc"/>
+  <circle cx="73" cy="72" r="31" fill="#e4effd" stroke="#85aed6" stroke-width="2"/>
+  <text class="code" x="73" y="81" text-anchor="middle" font-size="19" fill="#185b9a" font-weight="600">init</text>
+  <circle cx="237" cy="72" r="31" fill="#e4effd" stroke="#85aed6" stroke-width="2"/>
+  <text class="code" x="237" y="81" text-anchor="middle" font-size="19" fill="#185b9a" font-weight="600">read</text>
+  <circle cx="403" cy="72" r="31" fill="#e4effd" stroke="#85aed6" stroke-width="2"/>
+  <text class="code" x="403" y="81" text-anchor="middle" font-size="19" fill="#185b9a" font-weight="600">test</text>
+  <circle cx="567" cy="72" r="31" fill="#e4effd" stroke="#85aed6" stroke-width="2"/>
+  <text class="code" x="567" y="81" text-anchor="middle" font-size="19" fill="#185b9a" font-weight="600">use</text>
+  <path d="M106 72H203" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <path d="M436 72H533" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <path d="M262 50Q320 1 378 50" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <path d="M378 94Q320 143 262 94" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <path d="M22 142H618" stroke="#cfdae4" stroke-width="1.5"/>
+  <text x="319" y="178" text-anchor="middle" font-size="22" fill="#193247" font-weight="600">终点</text>
+  <text class="code" x="203" y="215" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">init</text>
+  <text class="code" x="294" y="215" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">read</text>
+  <text class="code" x="385" y="215" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">test</text>
+  <text class="code" x="476" y="215" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">use</text>
+  <text x="61" y="336" text-anchor="middle" font-size="22" fill="#193247" font-weight="600">起点</text>
+  <text class="code" x="122" y="258" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">init</text>
+  <rect x="162" y="227" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="203.0" y="257.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <rect x="253" y="227" width="82" height="46" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="294.0" y="257.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">1</text>
+  <rect x="344" y="227" width="82" height="46" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="385.0" y="257.82" text-anchor="middle" font-size="23" fill="#09665a" font-weight="600">2</text>
+  <rect x="435" y="227" width="82" height="46" rx="10" fill="#ffeedb" stroke="#eeb47c" stroke-width="1.6"/>
+  <text class="code" x="476.0" y="257.82" text-anchor="middle" font-size="23" fill="#9a4619" font-weight="600">3</text>
+  <text class="code" x="122" y="311" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">read</text>
+  <rect x="162" y="280" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="203.0" y="310.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <rect x="253" y="280" width="82" height="46" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="294.0" y="310.82" text-anchor="middle" font-size="23" fill="#09665a" font-weight="600">2</text>
+  <rect x="344" y="280" width="82" height="46" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="385.0" y="310.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">1</text>
+  <rect x="435" y="280" width="82" height="46" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="476.0" y="310.82" text-anchor="middle" font-size="23" fill="#09665a" font-weight="600">2</text>
+  <text class="code" x="122" y="364" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">test</text>
+  <rect x="162" y="333" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="203.0" y="363.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <rect x="253" y="333" width="82" height="46" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="294.0" y="363.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">1</text>
+  <rect x="344" y="333" width="82" height="46" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="385.0" y="363.82" text-anchor="middle" font-size="23" fill="#09665a" font-weight="600">2</text>
+  <rect x="435" y="333" width="82" height="46" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="476.0" y="363.82" text-anchor="middle" font-size="23" fill="#185b9a" font-weight="600">1</text>
+  <text class="code" x="122" y="417" text-anchor="middle" font-size="18" fill="#465e71" font-weight="600">use</text>
+  <rect x="162" y="386" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="203.0" y="416.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <rect x="253" y="386" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="294.0" y="416.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <rect x="344" y="386" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="385.0" y="416.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <rect x="435" y="386" width="82" height="46" rx="10" fill="#edf2f6" stroke="#d6e0e7" stroke-width="1.6"/>
+  <text class="code" x="476.0" y="416.82" text-anchor="middle" font-size="23" fill="#465e71">—</text>
+  <text x="320" y="482" text-anchor="middle" font-size="21" fill="#465e71">数字表示首次出现的轮次，横线表示不可达</text>
+</svg>

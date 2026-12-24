@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="536" height="438" viewBox="0 0 536 438" role="img" aria-labelledby="title desc">
+  <title id="title">OpenRASP 在文件打开前做出阻断决定</title>
+  <desc id="desc">进入 FileInputStream(File) 构造方法后，探针将路径交给 readFile 插件。Java 端汇总插件结果。若继续执行，构造方法尝试打开文件，打开成功后业务代码才能调用 read。若执行阻断，探针抛出异常，构造方法不会执行到 open。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#526d68"/>
+    </marker>
+    <style>
+      text { font: 20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: #193c37; }
+      .code { font: 19px Menlo, Consolas, monospace; }
+      .heading { font-weight: 600; }
+      .step { fill: #fff; stroke: #95b3aa; stroke-width: 1.5; }
+      .line { fill: none; stroke: #526d68; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="534" height="436" rx="14" fill="#f7faf9" stroke="#d2e0dc"/>
+  <rect class="step" x="84" y="18" width="368" height="48" rx="9"/>
+  <text class="code" x="268" y="49">new FileInputStream(file)</text>
+  <path class="line" d="M268 66V91"/>
+  <rect x="84" y="94" width="368" height="76" rx="9" fill="#e6f3ee" stroke="#75a594" stroke-width="1.5"/>
+  <text class="heading" x="268" y="124">readFile 插件检查路径</text>
+  <text class="code" x="268" y="152">path, realpath</text>
+  <path class="line" d="M268 170V195"/>
+  <rect x="84" y="198" width="368" height="50" rx="9" fill="#155b4e"/>
+  <text class="heading" x="268" y="230" style="fill:white">Java 端汇总检查结果</text>
+  <path class="line" d="M268 248V270H135V311"/>
+  <path class="line" d="M268 248V270H401V311"/>
+  <text class="heading" x="197" y="299" style="fill:#126958">放行</text>
+  <text class="heading" x="339" y="299" style="fill:#914024">阻断</text>
+  <rect class="step" x="14" y="314" width="242" height="106" rx="9"/>
+  <text class="code" x="135" y="345">open(name)</text>
+  <text x="135" y="377">打开成功后</text>
+  <text x="135" y="403">才能调用 read()</text>
+  <rect x="280" y="314" width="242" height="106" rx="9" fill="#fff4ed" stroke="#ce967e" stroke-width="1.5"/>
+  <text class="code" x="401" y="345" style="fill:#843a20">handleBlock()</text>
+  <text x="401" y="377" style="fill:#843a20">抛出异常</text>
+  <text x="401" y="403" style="fill:#843a20">未执行到 open()</text>
+</svg>

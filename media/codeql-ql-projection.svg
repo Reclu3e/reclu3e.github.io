@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="428" viewBox="0 0 640 428" role="img" aria-labelledby="title desc">
+  <title id="title">一次调用和两条谓词结果</title>
+  <desc id="desc">第 4 行的 say 调用有两个实参，起始列分别为 13 和 24。只投影行号时，两条记录合并成一个 4。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#185b9a"/></marker>
+    <marker id="tip-g" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#09665a"/></marker>
+  </defs>
+  <rect width="640" height="428" rx="14" fill="#f7f9fc"/>
+  <rect x="88" y="20" width="464" height="57" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="320.0" y="55.64" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">第 4 行  say("Hello, ", "World!")</text>
+  <path d="M320 78V133H164V163" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <path d="M320 133H476V163" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text class="code" x="338" y="114" text-anchor="start" font-size="22" fill="#185b9a">getAPart()</text>
+  <rect x="20" y="166" width="287" height="83" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="163.5" y="200.5" text-anchor="middle" font-size="25" fill="#193247" font-weight="600">"Hello, "</text>
+  <text x="163.5" y="227.5" text-anchor="middle" font-size="22" fill="#193247">行 4  ·  列 13</text>
+  <rect x="333" y="166" width="287" height="83" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="476.5" y="200.5" text-anchor="middle" font-size="25" fill="#193247" font-weight="600">"World!"</text>
+  <text x="476.5" y="227.5" text-anchor="middle" font-size="22" fill="#193247">行 4  ·  列 24</text>
+  <path d="M164 250V313H320V344" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <path d="M476 250V313H320" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="289" text-anchor="middle" font-size="22" fill="#09665a" font-weight="600">只保留行号</text>
+  <rect x="163" y="347" width="314" height="59" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text x="320.0" y="384.66" text-anchor="middle" font-size="24" fill="#09665a" font-weight="600">结果集合  { 4 }</text>
+</svg>

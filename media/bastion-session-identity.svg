@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="410" viewBox="0 0 560 410" role="img" aria-labelledby="title desc">
+  <title id="title">两个操作人和同一个目标账号</title>
+  <desc id="desc">lin 和 yu 分别通过 KoKo 建立 lin-01、yu-01，连接到 report-01 的 reader 账号。Core 提供授权信息。</desc>
+  <defs>
+    <style>
+      text {font:20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill:#163b39; text-anchor:middle}
+      .head {font-size:22px;font-weight:650}
+      .code {font:600 20px Menlo,Consolas,monospace}
+      .time {font:600 19px Menlo,Consolas,monospace;fill:#39556a}
+      .note {font-size:19px;fill:#40596d}
+      .accent {font-weight:650;fill:#14644f}
+      .warn {font-weight:650;fill:#924619}
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#486379"/></marker>
+  </defs>
+  <rect width="560" height="410" rx="12" fill="#fbfcfe"/>
+  <rect x="14" y="14" width="258" height="84" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="143.0" y="48" class="head">lin</text>
+  <text x="143.0" y="79" class="note">会话 lin-01</text>
+  <path d="M143 98V141" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="288" y="14" width="258" height="84" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="417.0" y="48" class="head">yu</text>
+  <text x="417.0" y="79" class="note">会话 yu-01</text>
+  <path d="M417 98V141" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="14" y="144" width="532" height="90" rx="10" fill="#ffffff" stroke="#9eb2c3" stroke-width="1.5"/>
+  <text x="280" y="179" class="head">KoKo 代理两条 SSH 连接</text>
+  <text x="280" y="211" class="note">Core 提供用户、资产和授权信息</text>
+  <path d="M143 234V297" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="182" y="272" class="time">lin-01</text>
+  <path d="M417 234V297" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="456" y="272" class="time">yu-01</text>
+  <rect x="36" y="300" width="488" height="84" rx="10" fill="#e7f5ee" stroke="#79b79f" stroke-width="1.5"/>
+  <text x="280.0" y="334" class="head">report-01</text>
+  <text x="280.0" y="365" class="note">两条连接都使用目标账号 reader</text>
+</svg>

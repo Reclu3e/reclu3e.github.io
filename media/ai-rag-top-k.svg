@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="428" viewBox="0 0 640 428" role="img" aria-labelledby="title desc">
+  <title id="title">检索两条资料时，权限过滤的位置</title>
+  <desc id="desc">四个 Chunk 中，用户只能读取审批单和通用手册。左边先过滤再取两条，右边先取两条再过滤，通用手册因此落选。</desc>
+  <style>
+    text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+  </style>
+  <rect width="640" height="428" rx="14" fill="#f7f9fc"/>
+  <text x="24" y="37" text-anchor="start" font-size="23" font-weight="600" fill="#193247">全库按相关性排序</text>
+  <rect x="24" y="56" width="139" height="53" rx="10" fill="#edf2f6" stroke="#c4d1dc" stroke-width="1.5"/>
+  <text x="93" y="89.0" text-anchor="middle" font-size="19" font-weight="600" fill="#485e72">仓储手册 · 99</text>
+  <rect x="175" y="56" width="139" height="53" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.5"/>
+  <text x="244" y="89.0" text-anchor="middle" font-size="19" font-weight="600" fill="#09665a">审批单 · 96</text>
+  <rect x="326" y="56" width="139" height="53" rx="10" fill="#edf2f6" stroke="#c4d1dc" stroke-width="1.5"/>
+  <text x="395" y="89.0" text-anchor="middle" font-size="19" font-weight="600" fill="#485e72">内部通知 · 94</text>
+  <rect x="477" y="56" width="139" height="53" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.5"/>
+  <text x="546" y="89.0" text-anchor="middle" font-size="19" font-weight="600" fill="#09665a">通用手册 · 90</text>
+  <text x="24" y="143" text-anchor="start" font-size="21" font-weight="500" fill="#193247">用户 lin 只可读审批单、通用手册</text>
+  <text x="166" y="196" text-anchor="middle" font-size="23" font-weight="600" fill="#185b9a">先筛出可读的 Chunk</text>
+  <rect x="25" y="213" width="282" height="59" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.5"/>
+  <text x="166" y="250.0" text-anchor="middle" font-size="24" font-weight="600" fill="#185b9a">审批单、通用手册</text>
+  <path d="M108 279 V335 m-7 -6 7 8 7 -8" stroke="#185b9a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="none"/>
+  <text x="126" y="316" text-anchor="start" font-size="21" font-weight="500" fill="#185b9a">取前两条</text>
+  <rect x="25" y="346" width="282" height="58" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.5"/>
+  <text x="166" y="382.0" text-anchor="middle" font-size="24" font-weight="600" fill="#09665a">审批单、通用手册</text>
+  <text x="474" y="196" text-anchor="middle" font-size="23" font-weight="600" fill="#67479a">先取全库前两条</text>
+  <rect x="333" y="213" width="282" height="59" rx="10" fill="#f0eafa" stroke="#b9a2dd" stroke-width="1.5"/>
+  <text x="474" y="250.0" text-anchor="middle" font-size="24" font-weight="600" fill="#67479a">仓储手册、审批单</text>
+  <path d="M416 279 V335 m-7 -6 7 8 7 -8" stroke="#67479a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="none"/>
+  <text x="434" y="316" text-anchor="start" font-size="21" font-weight="500" fill="#67479a">剔除仓储手册</text>
+  <rect x="333" y="346" width="282" height="58" rx="10" fill="#fff0e8" stroke="#e5ae93" stroke-width="1.5"/>
+  <text x="474" y="382.0" text-anchor="middle" font-size="24" font-weight="600" fill="#8c462a">只有审批单</text>
+</svg>

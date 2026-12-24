@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="387" viewBox="0 0 560 387" role="img" aria-labelledby="title desc">
+  <title id="title">新连接与已建立连接的回包</title>
+  <desc id="desc">报表服务向数据库发起连接，数据库按原端口回包时状态匹配，另开连接则需要重新匹配规则。</desc>
+  <defs>
+    <style>
+      text {font:20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill:#163b39; text-anchor:middle}
+      .head {font-size:22px;font-weight:650}
+      .code {font:600 20px Menlo,Consolas,monospace}
+      .time {font:600 19px Menlo,Consolas,monospace;fill:#39556a}
+      .note {font-size:19px;fill:#40596d}
+      .accent {font-weight:650;fill:#14644f}
+      .warn {font-weight:650;fill:#924619}
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#486379"/></marker>
+  </defs>
+  <rect width="560" height="387" rx="12" fill="#fbfcfe"/>
+  <text x="119" y="39" class="head">报表服务</text>
+  <text x="444" y="39" class="head">数据库</text>
+  <rect x="21" y="60" width="518" height="79" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="83" y="94" class="code">51000</text>
+  <text x="476" y="94" class="code">5432</text>
+  <path d="M134 88H427" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="280" y="122" class="note">新连接命中允许规则，建立状态</text>
+  <rect x="21" y="157" width="518" height="86" rx="10" fill="#e7f5ee" stroke="#79b79f" stroke-width="1.5"/>
+  <text x="83" y="193" class="code">51000</text>
+  <text x="476" y="193" class="code">5432</text>
+  <path d="M427 187H134" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="280" y="225" class="accent">数据库回包，匹配已有状态</text>
+  <rect x="21" y="261" width="518" height="100" rx="10" fill="#fff1e4" stroke="#d69b69" stroke-width="1.5"/>
+  <text x="83" y="302" class="code">9000</text>
+  <text x="476" y="302" class="code">52000</text>
+  <path d="M427 295H134" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="280" y="340" class="warn">数据库另开连接，重新查规则</text>
+</svg>

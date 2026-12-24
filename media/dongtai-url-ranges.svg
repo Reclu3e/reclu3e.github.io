@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="370" viewBox="0 0 550 370" role="img" aria-labelledby="title desc">
+  <title id="title">两次 connect 调用中 HOST 与 QUERY 的污点范围</title>
+  <desc id="desc">绿色格子代表来自请求的字符。事件 731 的 HOST 有 11 个这样的字符，搜索返回 True。事件 811 的 QUERY 有 7 个，HOST 的标记为空，搜索返回 False。</desc>
+  <defs>
+    <style>
+      text { font: 20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #193c37; text-anchor: middle; }
+      .heading { font-size: 23px; font-weight: 650; }
+      .code { font-family: "SFMono-Regular", Menlo, Consolas, monospace; }
+      .accent { fill: #086654; font-weight: 600; }
+      .muted { fill: #485e5d; }
+      .start { text-anchor: start; }
+      .end { text-anchor: end; }
+      .tainted { fill: #116c59; }
+      .plain { fill: #d0dcd9; }
+      .split { stroke: #f7faf9; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="548" height="368" rx="14" fill="#f7faf9" stroke="#d2e0dc"/>
+  <text class="heading start" x="27" y="40">731 · connect</text>
+  <text class="accent end" x="523" y="40">找到路径</text>
+  <text class="code start" x="27" y="84">HOST</text>
+  <text class="code start muted" x="27" y="125">QUERY</text>
+  <rect class="tainted" x="132" y="61" width="264" height="29" rx="4"/>
+  <rect class="tainted" x="132" y="102" width="168" height="29" rx="4"/>
+  <path class="split" d="M156 61v29 M180 61v29 M204 61v29 M228 61v29 M252 61v29 M276 61v29 M300 61v29 M324 61v29 M348 61v29 M372 61v29 M156 102v29 M180 102v29 M204 102v29 M228 102v29 M252 102v29 M276 102v29"/>
+  <text x="523" y="84" class="code end accent">[0, 11)</text>
+  <text x="523" y="125" class="code end muted">[0, 7)</text>
+
+  <path d="M26 156H524" stroke="#c2d5cf" stroke-width="1.5"/>
+  <text class="heading start" x="27" y="194">811 · connect</text>
+  <text class="end muted" x="523" y="194">未找到路径</text>
+  <text class="code start" x="27" y="238">HOST</text>
+  <text class="code start muted" x="27" y="279">QUERY</text>
+  <rect class="plain" x="132" y="215" width="264" height="29" rx="4"/>
+  <rect class="plain" x="132" y="256" width="264" height="29" rx="4"/>
+  <rect class="tainted" x="228" y="256" width="168" height="29" rx="4"/>
+  <path class="split" d="M156 215v29 M180 215v29 M204 215v29 M228 215v29 M252 215v29 M276 215v29 M300 215v29 M324 215v29 M348 215v29 M372 215v29 M156 256v29 M180 256v29 M204 256v29 M228 256v29 M252 256v29 M276 256v29 M300 256v29 M324 256v29 M348 256v29 M372 256v29"/>
+  <text x="523" y="238" class="code end">[]</text>
+  <text x="523" y="279" class="code end muted">[4, 11)</text>
+
+  <rect class="tainted" x="66" y="323" width="20" height="20" rx="3"/>
+  <text class="start muted" x="98" y="341">来自请求的字符</text>
+  <rect class="plain" x="314" y="323" width="20" height="20" rx="3"/>
+  <text class="start muted" x="346" y="341">未标记的字符</text>
+</svg>

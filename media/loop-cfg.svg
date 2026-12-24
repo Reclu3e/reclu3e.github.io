@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="434" viewBox="0 0 620 434" role="img" aria-labelledby="title desc">
+  <title id="title">带提前退出的 while 循环控制流图</title>
+  <desc id="desc">init 初始化 i 后到 hasNext。hasNext 判断是否还有参数，有则到 isStop，否则到 print。isStop 遇到 stop 就到 print，否则到 advance。advance 将 i 加一并回到 hasNext。print 打印 i。</desc>
+  <defs>
+    <style>
+      text {font: 17px Menlo,Consolas,monospace;fill:#183448;text-anchor:middle}
+      .name {font-weight:bold;fill:#245d8a}
+      .label {font-size:18px;fill:#425d72}
+      .node {fill:#fff;stroke:#b8cdda;stroke-width:1.6}
+      .decision {fill:#e7f2fc;stroke:#94bbdc}
+      .edge,.back {fill:none;stroke:#526f87;stroke-width:2.4;stroke-linejoin:round;marker-end:url(#arrow)}
+      .back {stroke:#087862;marker-end:url(#return)}
+    </style>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 11 5.5 0 11Z" fill="#526f87"/></marker>
+    <marker id="return" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 11 5.5 0 11Z" fill="#087862"/></marker>
+  </defs>
+  <rect width="620" height="434" rx="15" fill="#f7fafc"/>
+  <path class="edge" d="M199 75V126"/>
+  <path class="edge" d="M199 185V236"/>
+  <path class="edge" d="M199 295V348"/>
+  <path class="edge" d="M337 156H544V348"/>
+  <path class="edge" d="M375 266H448V348"/>
+  <path class="back" d="M116 378H24V156H60"/>
+  <text class="label" x="237" y="217">true</text>
+  <text class="label" x="240" y="327">false</text>
+  <text class="label" x="440" y="141">false</text>
+  <text class="label" x="417" y="251">true</text>
+  <rect class="node" x="99" y="18" width="200" height="57" rx="9"/>
+  <text x="199" y="54"><tspan class="name">init</tspan>  i = 0</text>
+  <rect class="node decision" x="61" y="127" width="276" height="58" rx="9"/>
+  <text x="199" y="164"><tspan class="name">hasNext</tspan>  i &lt; args.length</text>
+  <rect class="node decision" x="43" y="237" width="332" height="58" rx="9"/>
+  <text x="209" y="274"><tspan class="name">isStop</tspan>  args[i].equals("stop")</text>
+  <rect x="116" y="349" width="166" height="58" rx="9" fill="#def5ed" stroke="#74bfa9" stroke-width="1.6"/>
+  <text x="199" y="386"><tspan class="name">advance</tspan>  i++</text>
+  <rect class="node" x="394" y="349" width="204" height="58" rx="9"/>
+  <text x="496" y="386"><tspan class="name">print</tspan>  println(i)</text>
+</svg>

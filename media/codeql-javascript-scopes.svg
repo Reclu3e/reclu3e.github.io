@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="476" viewBox="0 0 640 476" role="img" aria-labelledby="title desc">
+  <title id="title">块作用域里的两个 message</title>
+  <desc id="desc">第 3 行的声明和第 4 行的读取都指向块内变量 #20069。第 1 行的声明和第 6 行的读取都指向外层变量 #20057。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-b" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#185b9a"/></marker>
+    <marker id="tip-p" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#67479a"/></marker>
+  </defs>
+  <rect width="640" height="476" rx="14" fill="#f7f9fc"/>
+  <rect x="14" y="14" width="612" height="448" rx="13" fill="#eaf3ff" stroke="#99badd" stroke-width="1.6"/>
+  <text x="36" y="50" text-anchor="start" font-size="23" fill="#185b9a" font-weight="600">外层作用域  #20000</text>
+  <rect x="36" y="69" width="274" height="57" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="173.0" y="104.3" text-anchor="middle" font-size="20" fill="#193247">第 1 行  const message</text>
+  <rect x="407" y="69" width="195" height="86" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="504.5" y="105.0" text-anchor="middle" font-size="22" fill="#185b9a" font-weight="600">message</text>
+  <text class="code" x="504.5" y="132.0" text-anchor="middle" font-size="21" fill="#185b9a">#20057</text>
+  <path d="M311 98H404" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text class="code" x="357" y="86" text-anchor="middle" font-size="20" fill="#185b9a">decl</text>
+  <rect x="35" y="166" width="484" height="198" rx="11" fill="#f4effc" stroke="#b59bd9" stroke-width="1.6"/>
+  <text x="52" y="197" text-anchor="start" font-size="22" fill="#67479a" font-weight="600">块作用域  #20068</text>
+  <rect x="51" y="212" width="245" height="52" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="173.5" y="244.46" text-anchor="middle" font-size="19" fill="#193247">第 3 行  const message</text>
+  <rect x="51" y="294" width="245" height="52" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="173.5" y="326.8" text-anchor="middle" font-size="20" fill="#193247">第 4 行  读 message</text>
+  <rect x="366" y="232" width="137" height="94" rx="10" fill="#f0eafa" stroke="#b9a2dd" stroke-width="1.6"/>
+  <text class="code" x="434.5" y="272.0" text-anchor="middle" font-size="21" fill="#67479a" font-weight="600">message</text>
+  <text class="code" x="434.5" y="299.0" text-anchor="middle" font-size="20" fill="#67479a">#20069</text>
+  <path d="M297 238H363" stroke="#67479a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-p)"/>
+  <text class="code" x="330" y="226" text-anchor="middle" font-size="19" fill="#67479a">decl</text>
+  <path d="M297 320H363" stroke="#67479a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-p)"/>
+  <text class="code" x="330" y="308" text-anchor="middle" font-size="19" fill="#67479a">bind</text>
+  <rect x="36" y="385" width="274" height="55" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="173.0" y="419.64" text-anchor="middle" font-size="21" fill="#193247">第 6 行  读 message</text>
+  <path d="M311 412H565V158" stroke="#185b9a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-b)"/>
+  <text class="code" x="397" y="399" text-anchor="middle" font-size="21" fill="#185b9a">bind</text>
+</svg>

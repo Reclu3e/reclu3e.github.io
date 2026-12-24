@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="392" viewBox="0 0 560 392" role="img" aria-labelledby="title desc">
+  <title id="title">同一个任务号下的多条交付记录</title>
+  <desc id="desc">报表属于租户 shop，任务 report-7，版本 2。send-1 租户不同，send-2 版本不同，send-3 三个字段都相同。</desc>
+  <defs>
+    <style>
+      text {font:20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill:#163b39; text-anchor:middle}
+      .head {font-size:22px;font-weight:650}
+      .code {font:600 17px Menlo,Consolas,monospace}
+      .time {font:600 19px Menlo,Consolas,monospace;fill:#39556a}
+      .note {font-size:19px;fill:#40596d}
+      .accent {font-weight:650;fill:#14644f}
+      .warn {font-weight:650;fill:#924619}
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#486379"/></marker>
+  </defs>
+  <rect width="560" height="392" rx="12" fill="#fbfcfe"/>
+  <rect x="36" y="14" width="488" height="84" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="280.0" y="48" class="head">09:00:00 · 生成受限报表</text>
+  <text x="280.0" y="79" class="note">租户 shop　任务 report-7　版本 2</text>
+  <rect x="18" y="125" width="524" height="70" rx="10" fill="#ffffff" stroke="#9eb2c3" stroke-width="1.5"/>
+  <text x="62" y="167" class="code">send-1</text>
+  <text x="138" y="167" class="time">+10s</text>
+  <text x="286" y="167" class="code">stock / report-7 / 2</text>
+  <text x="475" y="167" class="note">租户不同</text>
+  <rect x="18" y="211" width="524" height="70" rx="10" fill="#ffffff" stroke="#9eb2c3" stroke-width="1.5"/>
+  <text x="62" y="253" class="code">send-2</text>
+  <text x="138" y="253" class="time">+20s</text>
+  <text x="286" y="253" class="code">shop / report-7 / 1</text>
+  <text x="475" y="253" class="note">版本不同</text>
+  <rect x="18" y="297" width="524" height="70" rx="10" fill="#e7f5ee" stroke="#79b79f" stroke-width="1.5"/>
+  <text x="62" y="339" class="code">send-3</text>
+  <text x="138" y="339" class="time">+40s</text>
+  <text x="286" y="339" class="code">shop / report-7 / 2</text>
+  <text x="475" y="339" class="accent">三项相符</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="489" viewBox="0 0 640 489" role="img" aria-labelledby="title desc">
+  <title id="title">Go 表达式的下标和对象绑定</title>
+  <desc id="desc">调用 #10040 的子节点 1 是实参 message。选择表达式 #10049 的子节点 1 是 Println。message 的声明和使用都指向变量对象 #10016。</desc>
+  <defs>
+    <style>
+      text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+      .code {font-family: Menlo, Consolas, 'Liberation Mono', 'PingFang SC', 'Microsoft YaHei', monospace}
+    </style>
+    <marker id="tip-g" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#09665a"/></marker>
+    <marker id="tip-s" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5 0 11Z" fill="#49657d"/></marker>
+  </defs>
+  <rect width="640" height="489" rx="14" fill="#f7f9fc"/>
+  <rect x="113" y="20" width="414" height="55" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="320.0" y="54.64" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">fmt.Println(message)  #10040</text>
+  <path d="M320 75V98H162V135" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <path d="M320 98H475V135" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <text class="code" x="143" y="125" text-anchor="middle" font-size="22" fill="#465e71" font-weight="600">0</text>
+  <text class="code" x="497" y="125" text-anchor="middle" font-size="22" fill="#185b9a" font-weight="600">1</text>
+  <rect x="20" y="138" width="284" height="56" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="162.0" y="173.14" text-anchor="middle" font-size="21" fill="#193247">fmt.Println  #10049</text>
+  <rect x="344" y="138" width="273" height="56" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="480.5" y="173.48" text-anchor="middle" font-size="22" fill="#185b9a">message  #10062</text>
+  <path d="M162 194V216H85V251" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <path d="M162 216H245V251" stroke="#49657d" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-s)"/>
+  <text class="code" x="64" y="243" text-anchor="middle" font-size="21" fill="#465e71" font-weight="600">0</text>
+  <text class="code" x="265" y="243" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">1</text>
+  <rect x="19" y="254" width="130" height="75" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="84.0" y="284.5" text-anchor="middle" font-size="22" fill="#193247" font-weight="600">fmt</text>
+  <text class="code" x="84.0" y="311.5" text-anchor="middle" font-size="20" fill="#193247">#10053</text>
+  <rect x="166" y="254" width="161" height="75" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.6"/>
+  <text class="code" x="246.5" y="284.5" text-anchor="middle" font-size="21" fill="#185b9a" font-weight="600">Println</text>
+  <text class="code" x="246.5" y="311.5" text-anchor="middle" font-size="20" fill="#185b9a">#10056</text>
+  <path d="M246 330V388" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <text class="code" x="259" y="367" text-anchor="start" font-size="20" fill="#09665a">uses</text>
+  <path d="M399 195V388" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <text class="code" x="386" y="276" text-anchor="end" font-size="20" fill="#09665a">uses</text>
+  <rect x="455" y="254" width="164" height="75" rx="10" fill="#ffffff" stroke="#bdccd7" stroke-width="1.6"/>
+  <text class="code" x="537.0" y="284.5" text-anchor="middle" font-size="21" fill="#193247" font-weight="600">#10033</text>
+  <text x="537.0" y="311.5" text-anchor="middle" font-size="19" fill="#193247">第 6 行声明</text>
+  <path d="M537 330V388" stroke="#09665a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-g)"/>
+  <text class="code" x="550" y="367" text-anchor="start" font-size="20" fill="#09665a">defs</text>
+  <rect x="34" y="391" width="271" height="77" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="169.5" y="422.5" text-anchor="middle" font-size="22" fill="#09665a" font-weight="600">#10059</text>
+  <text x="169.5" y="449.5" text-anchor="middle" font-size="21" fill="#09665a">函数对象 Println</text>
+  <rect x="333" y="391" width="284" height="77" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.6"/>
+  <text class="code" x="475.0" y="422.5" text-anchor="middle" font-size="22" fill="#09665a" font-weight="600">#10016</text>
+  <text x="475.0" y="449.5" text-anchor="middle" font-size="21" fill="#09665a">变量对象 message</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="378" viewBox="0 0 560 378" role="img" aria-labelledby="title desc">
+  <title id="title">同名文件的两个版本</title>
+  <desc id="desc">报表 v1 和 v2 独立等待扫描，v1 的结果只能批准 v1。</desc>
+  <defs>
+    <style>
+      text {font:20px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill:#163b39; text-anchor:middle}
+      .head {font-size:22px;font-weight:650}
+      .code {font:600 20px Menlo,Consolas,monospace}
+      .time {font:600 19px Menlo,Consolas,monospace;fill:#39556a}
+      .note {font-size:19px;fill:#40596d}
+      .accent {font-weight:650;fill:#14644f}
+      .warn {font-weight:650;fill:#924619}
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#486379"/></marker>
+  </defs>
+  <rect width="560" height="378" rx="12" fill="#fbfcfe"/>
+  <rect x="36" y="14" width="488" height="84" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="280.0" y="48" class="head">上传 report.txt</text>
+  <text x="280.0" y="79" class="note">同一个显示名称，两次独立写入</text>
+  <path d="M280 98v20H143v25" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M280 118H417v25" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="14" y="146" width="258" height="84" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="143.0" y="180" class="head">扫描 v1</text>
+  <text x="143.0" y="211" class="note">先提交扫描</text>
+  <rect x="288" y="146" width="258" height="84" rx="10" fill="#eaf2fa" stroke="#90adc6" stroke-width="1.5"/>
+  <text x="417.0" y="180" class="head">扫描 v2</text>
+  <text x="417.0" y="211" class="note">稍后上传新版</text>
+  <path d="M143 230V272" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M417 230V272" fill="none" stroke="#486379" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="14" y="276" width="258" height="84" rx="10" fill="#e7f5ee" stroke="#79b79f" stroke-width="1.5"/>
+  <text x="143.0" y="310" class="head">v1 扫描完成</text>
+  <text x="143.0" y="341" class="note">v1 未命中特征</text>
+  <rect x="288" y="276" width="258" height="84" rx="10" fill="#fff1e4" stroke="#d69b69" stroke-width="1.5"/>
+  <text x="417.0" y="310" class="head">v2 仍在扫描</text>
+  <text x="417.0" y="341" class="note">v2 等待结果</text>
+</svg>

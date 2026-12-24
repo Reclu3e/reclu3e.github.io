@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="472" viewBox="0 0 640 472" role="img" aria-labelledby="title desc">
+  <title id="title">发布查询经过两个资源服务器</title>
+  <desc id="desc">MCP Client 发送面向 MCP Server 的 Access Token。MCP Server 校验 Token 和项目读权限，再用单独取得的 Access Token 访问发布 API。</desc>
+  <style>
+    text {font-family: Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif}
+  </style>
+  <rect width="640" height="472" rx="14" fill="#f7f9fc"/>
+  <rect x="24" y="22" width="592" height="66" rx="10" fill="#e5f1ff" stroke="#8ab6e0" stroke-width="1.5"/>
+  <text x="320" y="62.0" text-anchor="middle" font-size="24" font-weight="600" fill="#185b9a">Host 中的 MCP Client</text>
+  <path d="M88 96 V174 m-7 -6 7 8 7 -8" stroke="#185b9a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="none"/>
+  <text x="115" y="128" text-anchor="start" font-size="23" font-weight="600" fill="#185b9a">Access Token · audience 为 MCP Server</text>
+  <text x="115" y="160" text-anchor="start" font-size="21" font-weight="500" fill="#193247">调用 get_release，商城项目</text>
+  <rect x="24" y="185" width="592" height="96" rx="10" fill="#f0eafa" stroke="#b9a2dd" stroke-width="1.5"/>
+  <text x="320" y="223" text-anchor="middle" font-size="25" font-weight="600" fill="#67479a">MCP Server</text>
+  <text x="320" y="259" text-anchor="middle" font-size="21" font-weight="500" fill="#67479a">校验 Token 和 Alice 对商城项目的读权限</text>
+  <path d="M88 289 V367 m-7 -6 7 8 7 -8" stroke="#67479a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" fill="none"/>
+  <text x="115" y="321" text-anchor="start" font-size="23" font-weight="600" fill="#67479a">Access Token · audience 为发布 API</text>
+  <text x="115" y="353" text-anchor="start" font-size="21" font-weight="500" fill="#193247">使用单独取得的凭据查询版本</text>
+  <rect x="24" y="378" width="592" height="72" rx="10" fill="#dff5ec" stroke="#81c8b4" stroke-width="1.5"/>
+  <text x="320" y="421.0" text-anchor="middle" font-size="23" font-weight="600" fill="#09665a">发布 API · 校验 Token 和访问权限</text>
+</svg>
