@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="386" viewBox="0 0 560 386" role="img" aria-labelledby="title desc">
+  <title id="title">离线交付与在线读取的区别</title>
+  <desc id="desc">离线时，宿主向文件服务取文件，再将文件只读挂载给沙箱。在线时，沙箱经出口代理向文件服务发起请求。图中省略响应。</desc>
+  <style>
+    text {font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif; font-size:20px; fill:#38505a}
+    .title {font-size:23px;font-weight:700;fill:#183c40}
+    .label {font-size:21px;font-weight:650;fill:#14578c}
+    .task {fill:#07695f}
+    .edge {fill:#07695f;font-size:19px}
+    .sub {font-size:18px}
+  </style>
+  <defs>
+    <marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#08786b"/>
+    </marker>
+    <g id="file">
+      <rect x="20" y="70" width="128" height="84" rx="12" fill="#e6f1ff" stroke="#9abbdf"/>
+      <text class="label" x="84" y="105">文件服务</text>
+      <text class="sub" x="84" y="133">校验权限</text>
+    </g>
+  </defs>
+  <rect width="560" height="386" rx="16" fill="#f4f8fa"/>
+  <path d="M22 188H538" stroke="#d3e0e5" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text class="title" x="21" y="39" text-anchor="start">离线执行 · 宿主提前取文件</text>
+    <use href="#file"/>
+    <rect x="216" y="70" width="128" height="84" rx="12" fill="#fff" stroke="#9eb6c0"/>
+    <text class="label" x="280" y="105">Agent 宿主</text>
+    <text class="sub" x="280" y="133">准备输入</text>
+    <rect x="412" y="70" width="128" height="84" rx="12" fill="#dcf4ed" stroke="#78baad"/>
+    <text class="label task" x="476" y="105">任务沙箱</text>
+    <text class="sub" x="476" y="133">读本地文件</text>
+    <path d="M215 112H151" stroke="#08786b" stroke-width="2.5" marker-end="url(#end)"/>
+    <path d="M345 112H409" stroke="#08786b" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#end)"/>
+    <text class="edge" x="182" y="97">请求</text>
+    <text class="edge" x="378" y="97">挂载</text>
+    <text class="edge" x="378" y="142">只读</text>
+    <g transform="translate(0 190)">
+      <text class="title" x="21" y="43" text-anchor="start">在线读取 · 沙箱通过代理取文件</text>
+      <use href="#file"/>
+      <rect x="216" y="70" width="128" height="84" rx="12" fill="#fff" stroke="#9eb6c0"/>
+      <text class="label" x="280" y="105">出口代理</text>
+      <text class="sub" x="280" y="133">检查目的地</text>
+      <rect x="412" y="70" width="128" height="84" rx="12" fill="#dcf4ed" stroke="#78baad"/>
+      <text class="label task" x="476" y="105">任务沙箱</text>
+      <text class="sub" x="476" y="133">按需读取</text>
+      <path d="M215 112H151" stroke="#08786b" stroke-width="2.5" marker-end="url(#end)"/>
+      <path d="M411 112H347" stroke="#08786b" stroke-width="2.5" marker-end="url(#end)"/>
+      <text class="edge" x="182" y="97">转发</text>
+      <text class="edge" x="378" y="97">请求</text>
+    </g>
+  </g>
+</svg>
